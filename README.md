@@ -36,7 +36,6 @@ cp .env.example .env
 Open `.env` and replace `MONGO_URI` with your actual MongoDB Atlas connection string:
 
 ```
-MONGO_URI=mongodb+srv://YOUR_USER:YOUR_PASSWORD@cluster0.xxxxx.mongodb.net/?retryWrites=true&w=majority
 ```
 
 Start the backend:
